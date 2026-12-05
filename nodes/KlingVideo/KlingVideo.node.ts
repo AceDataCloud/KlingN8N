@@ -206,7 +206,7 @@ async function request(context: IExecuteFunctions, endpoint: string, body: IData
 export class KlingVideo implements INodeType {
   description: INodeTypeDescription = {
     displayName: 'Kling Video', name: 'klingVideo',
-    icon: { light: 'file:icon.svg', dark: 'file:icon.dark.svg' },
+    icon: { light: 'file:icon.png', dark: 'file:icon.dark.png' },
     group: ['transform'], version: 1,
     subtitle: '={{$parameter["operation"] + ": " + $parameter["resource"]}}',
     description: 'Generate a Kling video and retrieve the same task until it finishes',
